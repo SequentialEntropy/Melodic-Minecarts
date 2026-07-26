@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "io.github.sequentialentropy.melodicminecarts.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ExampleClientMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
