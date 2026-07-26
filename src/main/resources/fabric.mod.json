@@ -3,9 +3,9 @@
 	"id": "melodic-minecarts",
 	"version": "${version}",
 	"name": "Melodic Minecarts",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Dynamically plays real train motor sounds based on minecart velocity.",
 	"authors": [
-		"Me!"
+		"SequentialEntropy"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
@@ -30,7 +30,7 @@
 		}
 	],
 	"depends": {
-		"fabricloader": ">=0.19.3",
+		"fabricloader": ">=0.16.14",
 		"minecraft": "~1.21.2",
 		"java": ">=21",
 		"fabric-api": "*"
